@@ -15,4 +15,4 @@ Beginner programmer, ready for a first language? Novice programmer, want another
 
 Example
 ---
-![](https://github.com/4Lang/4/blob/master/sample_code/image/time.png?raw=true)
+![](https://github.com/4Lang/4/blob/master/sample_code/png/time.png?raw=true)
